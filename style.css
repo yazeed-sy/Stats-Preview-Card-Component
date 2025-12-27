@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    /* Colors */
+
+    /* Primary */
+
+    --Navy-950-main-background: hsl(233, 47%, 7%);
+    --Blue-950-card-background: hsl(244, 37%, 16%);
+    --Purple-500-accent: hsl(277, 64%, 61%);
+
+    /* Neutral */
+
+    --White-main-heading-stat: hsl(0, 0%, 100%);
+    --White-main-paragraph: hsla(0, 0%, 100%, 0.75);
+    --White-stat-headings: hsla(0, 0%, 100%, 0.6);
+
+    /* Fonts */
+
+    --body-font: "Inter", sans-serif;
+    --header-font: "Lexend Deca", sans-serif;
+}
+body
+{
+    background: var(--Navy-950-main-background);
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+    font-family: var(--body-font);
+}
+.container
+{
+    max-width: 960px;
+    background: var(--Blue-950-card-background);
+    display: flex;
+    align-items: stretch;
+    margin: 1rem;
+    border-radius: 0.35rem;
+    overflow: hidden;
+}
+.imga img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.container .content
+{
+    padding: 3.5rem;
+    flex:1;
+}
+.container .content h1
+{
+    color: white;
+    font-size: 2.35rem;
+    margin-bottom: 1.5rem;
+}
+.container .content h1 span
+{
+    color: var(--Purple-500-accent);
+}
+.container .content .discripsion
+{
+    margin-bottom: 3rem;
+    font-family: var(--header-font);
+    line-height: 1.6;
+    color: var(--White-main-paragraph);
+    font-size: 15px;
+}
+.container .ditials
+{
+    display: flex;
+    gap: 3rem;
+}
+.container .ditials .num
+{
+    color: var(--White-main-heading-stat);
+    margin-bottom: .25rem;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.container .ditials .topic
+{
+    color: var(--White-stat-headings);
+    font-size: .9rem;
+}
+.container .imga
+{
+    height: 100%;
+    position: relative;
+    flex: 1;
+}
+.container .imga::after
+{
+    content: '';
+    height: 100%;
+    width: 100%;
+    background-color: rgba(79, 3, 121, 0.6);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+@media (max-width: 768px)
+{
+    .container
+    {
+        text-align: center;
+        flex-direction: column-reverse;
+    }
+    .container .content
+    {
+        padding: 2rem;
+    }
+    .container .ditials
+    {
+        flex-direction: column;
+        gap: 2rem;
+
+    }
+}
